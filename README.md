@@ -194,3 +194,4 @@ I am actively seeking opportunities in:
 <p align="center">
   <b>Passionate about data. Driven by insights. Focused on impact.</b>
 </p>
+
